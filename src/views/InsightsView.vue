@@ -1,0 +1,1 @@
+<template><section class="panel insight"><span class="eyebrow">Reuse guidance</span><h2>Every packaging transition needs clear evidence, milestones and ownership</h2><p>Brands, retailers, hospitality teams, reuse operators and public authorities can coordinate readiness decisions in one place.</p></section></template>
